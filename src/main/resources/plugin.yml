@@ -1,7 +1,7 @@
 name: MonServeur
 version: 1.0.0
 main: dev.monserveur.MonServeurPlugin
-api-version: '1.21'
+api-version: '26.4'
 description: Plugin tout-en-un (grades, tags, économie, boutique, menus, niveaux, quêtes, homes, lobby)
 authors: [MonServeur]
 
